@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Endless Summer</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌻</text></svg>" />
+    <link rel="stylesheet" href="style.css" />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "./node_modules/three/build/three.module.js",
+          "three/addons/": "./node_modules/three/examples/jsm/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <canvas id="game"></canvas>
+
+    <div id="hud" class="hidden">
+      <div id="clock">☀️ 08:00</div>
+      <div id="dex">📷 0 / 0 species</div>
+      <div id="hint">Hold <b>Right Click</b> to raise your camera</div>
+    </div>
+
+    <div id="viewfinder" class="hidden">
+      <div class="corner tl"></div>
+      <div class="corner tr"></div>
+      <div class="corner bl"></div>
+      <div class="corner br"></div>
+      <div id="focus"></div>
+      <div id="vf-label"></div>
+      <div id="vf-rec">● REC</div>
+    </div>
+
+    <div id="flash"></div>
+    <div id="toasts"></div>
+
+    <div id="album" class="hidden">
+      <div class="album-inner">
+        <h2>Summer Album</h2>
+        <p class="sub">Press <b>Tab</b> to close</p>
+        <div id="album-grid"></div>
+      </div>
+    </div>
+
+    <div id="title">
+      <div class="title-card">
+        <h1>Endless&nbsp;Summer</h1>
+        <p class="tag">An infinite summer field. Find every creature. Take their picture.</p>
+        <button id="start">Click to Start</button>
+        <table class="controls">
+          <tr><td>WASD</td><td>Move</td></tr>
+          <tr><td>Shift</td><td>Sprint</td></tr>
+          <tr><td>Space</td><td>Jump</td></tr>
+          <tr><td>Mouse</td><td>Look</td></tr>
+          <tr><td>Right Click (hold)</td><td>Camera mode</td></tr>
+          <tr><td>Left Click</td><td>Snap photo</td></tr>
+          <tr><td>Scroll</td><td>Zoom</td></tr>
+          <tr><td>Tab</td><td>Album</td></tr>
+          <tr><td>T</td><td>Fast-forward time</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <script type="module" src="src/main.js"></script>
+  </body>
+</html>
